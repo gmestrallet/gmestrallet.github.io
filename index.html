@@ -1,304 +1,461 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
- <meta charset="UTF-8">
- <meta name="viewport" content="width=device-width, initial-scale=1.0">
- <title>Guillaume Mestrallet | Scientist</title>
- <style>
- * {
- box-sizing: border-box;
-}
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-html {
- scroll-behavior: smooth;
-}
+  <meta name="description"
+        content="Guillaume Mestrallet: Cancer Immunology, Bioinformatics, Scientific Publications, Consulting and Science Communication.">
 
-nav a:hover {
- color: #285781;
-}
+  <title>Guillaume Mestrallet | Scientist</title>
 
-section {
- scroll-margin-top: 20px;
-}
+  <style>
 
-@media (max-width: 650px) {
- header {
-  padding: 45px 15px;
- }
+    /* GENERAL SETTINGS */
 
- section {
-  margin: 20px auto;
-  padding: 20px;
- }
+    * {
+      box-sizing: border-box;
+    }
 
- #ImmunOncOmics {
-  padding: 25px;
- }
-}
- /* ImmunOncOmics Consulting Section */
+    html {
+      scroll-behavior: smooth;
+    }
 
-#ImmunOncOmics {
-  background: #ffffff;
-  border-radius: 12px;
-  padding: 35px;
-  margin: 40px auto;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background: #f8f9fa;
+      color: #222;
+      line-height: 1.7;
+    }
 
-#ImmunOncOmics h2 {
-  color: #17324d;
-}
+    a {
+      color: #1769aa;
+    }
 
-#ImmunOncOmics ul {
-  padding-left: 25px;
-}
+    h2 {
+      color: #17324d;
+    }
 
-#ImmunOncOmics li {
-  margin-bottom: 12px;
-}
-nav {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 15px;
-}
+    /* HEADER */
 
-nav a {
-  margin: 0;
-}
- .publication-card {
- display: flex;
- align-items: center;
- gap: 30px;
- background: white;
- padding: 25px;
- margin: 25px 0;
- border-radius: 12px;
- box-shadow: 0 4px 12px rgba(0,0,0,0.08);
-}
+    header {
+      background: #17324d;
+      color: white;
+      text-align: center;
+      padding: 70px 20px;
+    }
 
-.publication-image {
- width: 40%;
- height: auto;
- border-radius: 8px;
- object-fit: contain;
-}
+    header h1 {
+      margin: 0;
+    }
 
-.publication-info {
- flex: 1;
-}
+    /* NAVIGATION */
 
-.publication-info h3 {
- color: #17324d;
- margin-top: 0;
-}
+    nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 15px;
+      background: white;
+      padding: 18px;
+    }
 
-.publication-button {
- display: inline-block;
- background: #17324d;
- color: white;
- padding: 10px 20px;
- border-radius: 6px;
- text-decoration: none;
- margin-top: 10px;
-}
+    nav a {
+      margin: 0;
+      color: #17324d;
+      text-decoration: none;
+      font-weight: bold;
+    }
 
-.publication-button:hover {
- background: #285781;
-}
+    nav a:hover,
+    nav a:focus-visible {
+      color: #285781;
+      text-decoration: underline;
+    }
 
-@media (max-width: 650px) {
- .publication-card {
-  flex-direction: column;
- }
+    /* GENERAL SECTIONS */
 
- .publication-image {
-  width: 100%;
- }
-}
- body {
- font-family: Arial, sans-serif;
- margin: 0;
- background: #f8f9fa;
- color: #222;
- line-height: 1.7;
- }
- header {
- background: #17324d;
- color: white;
- text-align: center;
- padding: 70px 20px;
- }
- nav {
- background: white;
- padding: 18px;
- text-align: center;
- }
- nav a {
-  margin: 0;
-  color: #17324d;
-  text-decoration: none;
-  font-weight: bold;
- }
- section {
- max-width: 900px;
- margin: 40px auto;
- padding: 25px;
- }
- h2 { color: #17324d; }
- a { color: #1769aa; }
- footer {
- text-align: center;
- padding: 25px;
- background: #17324d;
- color: white;
- }
- </style>
+    section {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 25px;
+      scroll-margin-top: 20px;
+    }
+
+    /* PUBLICATION CARDS */
+
+    .publication-card {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      background: white;
+      padding: 25px;
+      margin: 25px 0;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    .publication-image {
+      width: 40%;
+      height: auto;
+      border-radius: 8px;
+      object-fit: contain;
+    }
+
+    .publication-info {
+      flex: 1;
+      min-width: 0;
+    }
+
+    .publication-info h3 {
+      color: #17324d;
+      margin-top: 0;
+    }
+
+    .publication-button {
+      display: inline-block;
+      background: #17324d;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      margin-top: 10px;
+    }
+
+    .publication-button:hover,
+    .publication-button:focus-visible {
+      background: #285781;
+    }
+
+    /* IMMUNONCOMICS CONSULTING */
+
+    #ImmunOncOmics {
+      background: white;
+      border-radius: 12px;
+      padding: 35px;
+      margin: 40px auto;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+    }
+
+    #ImmunOncOmics h2 {
+      color: #17324d;
+    }
+
+    #ImmunOncOmics ul {
+      padding-left: 25px;
+    }
+
+    #ImmunOncOmics li {
+      margin-bottom: 12px;
+    }
+
+    /* SPOTIFY PLAYER */
+
+    .spotify-player {
+      display: block;
+      width: 100%;
+      height: 232px;
+      border: 0;
+      border-radius: 12px;
+    }
+
+    /* FOOTER */
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #17324d;
+      color: white;
+    }
+
+    /* MOBILE RESPONSIVENESS */
+
+    @media (max-width: 650px) {
+
+      header {
+        padding: 45px 15px;
+      }
+
+      section {
+        margin: 20px auto;
+        padding: 20px;
+      }
+
+      #ImmunOncOmics {
+        margin: 20px auto;
+        padding: 25px;
+      }
+
+      .publication-card {
+        flex-direction: column;
+        align-items: stretch;
+      }
+
+      .publication-image {
+        width: 100%;
+      }
+
+    }
+
+  </style>
+
 </head>
+
 <body>
 
-<header>
- <h1>Guillaume Mestrallet</h1>
- <p>Cancer Immunology | Bioinformatics</p>
-</header>
+  <!-- HEADER -->
 
-<nav>
- <a href="#about">About</a>
- <a href="#publications">Scientific Publications</a>
- <a href="#ImmunOncOmics">Consulting</a>
- <a href="#popularization">Science Popularization</a>
- <a href="#contact">Contact</a>
-</nav>
+  <header>
 
-<section id="about">
- <h2>About</h2>
- <p>
- My research focuses on understanding how immune cells
- and their microenvironment influence tumor development
- and immune surveillance.
- </p>
-</section>
+    <h1>Guillaume Mestrallet</h1>
 
-<section id="publications">
- <h2>Scientific Publications</h2>
+    <p>Cancer Immunology | Bioinformatics</p>
 
- <h3>Selected Publications</h3>
+  </header>
 
- <div class="publication-card">
 
-  <img
-   src="cell-reports-medicine.jpg"
-   alt="Graphical abstract of Cell Reports Medicine publication"
-   class="publication-image">
+  <!-- NAVIGATION -->
 
-  <div class="publication-info">
+  <nav aria-label="Main navigation">
 
-   <h3>Reprogramming T cell-myeloid crosstalk overcomes immune resistance in colorectal cancer</h3>
+    <a href="#about">About</a>
 
-   <p>
-    <em>Cell Reports Medicine, 2026</em>
-   </p>
+    <a href="#publications">Scientific Publications</a>
 
-   <a href="https://doi.org/10.1016/j.xcrm.2026.102786"
-      target="_blank"
-      rel="noopener noreferrer"
-      class="publication-button">
-      Read Publication
-   </a>
+    <a href="#ImmunOncOmics">Consulting</a>
 
-  </div>
+    <a href="#popularization">Science Popularization</a>
 
- </div>
+    <a href="#contact">Contact</a>
 
- <h3>All Publications</h3>
+  </nav>
 
- <p>
-  <a href="https://scholar.google.com/citations?user=hzRJUlYAAAAJ&hl=fr&oi=ao"
-     target="_blank" rel="noopener noreferrer">
-   Google Scholar
-  </a>
-  |
-  <a href="https://orcid.org/0000-0002-9514-313X"
-     target="_blank" rel="noopener noreferrer">
-   ORCID
-  </a>
-  |
-  <a href="https://www.researchgate.net/profile/Guillaume-Mestrallet"
-     target="_blank" rel="noopener noreferrer">
-   ResearchGate
-  </a>
- </p>
-</section>
- 
-<section id="ImmunOncOmics">
- <h2>ImmunOncOmics | Bioinformatics Consulting</h2>
- <p>
- Specialized bioinformatics consulting services in cancer
- immunology, immunogenomics, and precision oncology.
- </p>
- <ul>
-  <li>Single-cell RNA sequencing (scRNA-seq)</li>
-  <li>Spatial transcriptomics</li>
-  <li>Whole-exome sequencing (WES)</li>
-  <li>Neoantigen identification and prioritization</li>
-  <li>Personalized mRNA vaccine design</li>
-  <li>HLA typing and immunogenomic analysis</li>
- </ul>
-</section>
- 
-<section id="popularization">
- <h2>Science Popularization / Vulgarisation Scientifique</h2>
- <p>
- Beyond academic research, I am interested in making
- science accessible to a broader audience through
- science communication and outreach activities.
- </p>
 
- <p>
- Listen to my science popularization podcast on Spotify (English/Français):
- </p>
+  <main>
 
- <p>
- <a href="https://open.spotify.com/show/4gGV2WUTfLhsTa920xtIXP"
-    target="_blank" rel="noopener noreferrer">
- 🎧 Listen on Spotify
- </a>
- </p>
+    <!-- ABOUT -->
 
- <iframe
-  title="Science popularization podcast on Spotify"
-  style="border-radius:12px; border:0;"
-  src="https://open.spotify.com/embed/show/4gGV2WUTfLhsTa920xtIXP"
-  width="100%"
-  height="232"
-  allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-  loading="lazy">
- </iframe>
-</section>
+    <section id="about">
 
-<section id="contact">
- <h2>Contact</h2>
+      <h2>About</h2>
 
- <p>
-  <strong>LinkedIn:</strong>
-  <a href="https://www.linkedin.com/in/gmestrallet/"
-     target="_blank" rel="noopener noreferrer">
-   Guillaume Mestrallet
-  </a>
- </p>
+      <p>
+        My research focuses on understanding how immune cells
+        and their microenvironment influence tumor development
+        and immune surveillance.
+      </p>
 
- <p>
-  <strong>GitHub:</strong>
-  <a href="https://github.com/gmestrallet"
-     target="_blank" rel="noopener noreferrer">
-   gmestrallet
-  </a>
- </p>
-</section>
+    </section>
 
-<footer>
- © 2026 Guillaume Mestrallet
-</footer>
+
+    <!-- SCIENTIFIC PUBLICATIONS -->
+
+    <section id="publications">
+
+      <h2>Scientific Publications</h2>
+
+      <h3>Selected Publications</h3>
+
+      <div class="publication-card">
+
+        <img
+          src="cell-reports-medicine.jpg"
+          alt="Graphical abstract of Cell Reports Medicine publication"
+          class="publication-image">
+
+        <div class="publication-info">
+
+          <h3>
+            Reprogramming T cell-myeloid crosstalk overcomes
+            immune resistance in colorectal cancer
+          </h3>
+
+          <p>
+            <em>Cell Reports Medicine, 2026</em>
+          </p>
+
+          <a
+            href="https://doi.org/10.1016/j.xcrm.2026.102786"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="publication-button">
+            Read Publication
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <h3>All Publications</h3>
+
+      <p>
+
+        <a
+          href="https://scholar.google.com/citations?user=hzRJUlYAAAAJ&amp;hl=fr&amp;oi=ao"
+          target="_blank"
+          rel="noopener noreferrer">
+          Google Scholar
+        </a>
+
+        |
+
+        <a
+          href="https://orcid.org/0000-0002-9514-313X"
+          target="_blank"
+          rel="noopener noreferrer">
+          ORCID
+        </a>
+
+        |
+
+        <a
+          href="https://www.researchgate.net/profile/Guillaume-Mestrallet"
+          target="_blank"
+          rel="noopener noreferrer">
+          ResearchGate
+        </a>
+
+      </p>
+
+    </section>
+
+
+    <!-- IMMUNONCOMICS CONSULTING -->
+
+    <section id="ImmunOncOmics">
+
+      <h2>ImmunOncOmics | Bioinformatics Consulting</h2>
+
+      <p>
+        Specialized bioinformatics consulting services in cancer
+        immunology, immunogenomics, and precision oncology.
+      </p>
+
+      <ul>
+
+        <li>
+          Single-cell RNA sequencing (scRNA-seq)
+        </li>
+
+        <li>
+          Spatial transcriptomics
+        </li>
+
+        <li>
+          Whole-exome sequencing (WES)
+        </li>
+
+        <li>
+          Neoantigen identification and prioritization
+        </li>
+
+        <li>
+          Personalized mRNA vaccine design
+        </li>
+
+        <li>
+          HLA typing and immunogenomic analysis
+        </li>
+
+      </ul>
+
+    </section>
+
+
+    <!-- SCIENCE POPULARIZATION -->
+
+    <section id="popularization">
+
+      <h2>
+        Science Popularization / Vulgarisation Scientifique
+      </h2>
+
+      <p>
+        Beyond academic research, I am interested in making
+        science accessible to a broader audience through
+        science communication and outreach activities.
+      </p>
+
+      <p>
+        Listen to my science popularization podcast on Spotify
+        (English/Français):
+      </p>
+
+      <p>
+
+        <a
+          href="https://open.spotify.com/show/4gGV2WUTfLhsTa920xtIXP"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          🎧 Listen on Spotify
+
+        </a>
+
+      </p>
+
+      <iframe
+        title="Science popularization podcast on Spotify"
+        class="spotify-player"
+        src="https://open.spotify.com/embed/show/4gGV2WUTfLhsTa920xtIXP"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        loading="lazy">
+      </iframe>
+
+    </section>
+
+
+    <!-- CONTACT -->
+
+    <section id="contact">
+
+      <h2>Contact</h2>
+
+      <p>
+
+        <strong>LinkedIn:</strong>
+
+        <a
+          href="https://www.linkedin.com/in/gmestrallet/"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          Guillaume Mestrallet
+
+        </a>
+
+      </p>
+
+      <p>
+
+        <strong>GitHub:</strong>
+
+        <a
+          href="https://github.com/gmestrallet"
+          target="_blank"
+          rel="noopener noreferrer">
+
+          gmestrallet
+
+        </a>
+
+      </p>
+
+    </section>
+
+  </main>
+
+
+  <!-- FOOTER -->
+
+  <footer>
+
+    © 2026 Guillaume Mestrallet
+
+  </footer>
 
 </body>
 </html>
