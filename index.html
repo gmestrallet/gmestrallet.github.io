@@ -6,13 +6,15 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
   <meta name="description"
-        content="Guillaume Mestrallet: Cancer Immunology, Bioinformatics, Scientific Publications, Consulting and Science Communication.">
+    content="Guillaume Mestrallet: Cancer Immunology, Bioinformatics, Scientific Publications, Consulting and Science Communication.">
 
   <title>Guillaume Mestrallet | Scientist</title>
 
   <style>
 
-    /* GENERAL SETTINGS */
+    /* =========================
+       GENERAL SETTINGS
+    ========================= */
 
     * {
       box-sizing: border-box;
@@ -23,7 +25,7 @@
     }
 
     body {
-      font-family: Arial, sans-serif;
+      font-family: Arial, Helvetica, sans-serif;
       margin: 0;
       background: #f8f9fa;
       color: #222;
@@ -34,11 +36,24 @@
       color: #1769aa;
     }
 
+    a:focus-visible {
+      outline: 3px solid #1769aa;
+      outline-offset: 3px;
+    }
+
     h2 {
+      color: #17324d;
+      font-size: 28px;
+      margin-top: 0;
+    }
+
+    h3 {
       color: #17324d;
     }
 
-    /* HEADER */
+    /* =========================
+       HEADER
+    ========================= */
 
     header {
       background: #17324d;
@@ -49,42 +64,63 @@
 
     header h1 {
       margin: 0;
+      font-size: 42px;
+      letter-spacing: 0.5px;
     }
 
-    /* NAVIGATION */
+    header p {
+      font-size: 19px;
+      margin-top: 15px;
+      color: #e1eaf2;
+    }
+
+    /* =========================
+       NAVIGATION
+    ========================= */
 
     nav {
       display: flex;
       justify-content: center;
+      align-items: center;
       flex-wrap: wrap;
-      gap: 15px;
+      gap: 20px;
       background: white;
-      padding: 18px;
+      padding: 18px 20px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.05);
     }
 
     nav a {
-      margin: 0;
       color: #17324d;
       text-decoration: none;
       font-weight: bold;
+      font-size: 15px;
+      transition: color 0.2s ease;
     }
 
     nav a:hover,
     nav a:focus-visible {
-      color: #285781;
+      color: #1769aa;
       text-decoration: underline;
     }
 
-    /* GENERAL SECTIONS */
+    /* =========================
+       GENERAL SECTIONS
+    ========================= */
 
     section {
       max-width: 900px;
       margin: 40px auto;
-      padding: 25px;
+      padding: 30px;
       scroll-margin-top: 20px;
     }
 
-    /* PUBLICATION CARDS */
+    section p {
+      font-size: 16px;
+    }
+
+    /* =========================
+       PUBLICATION CARDS
+    ========================= */
 
     .publication-card {
       display: flex;
@@ -112,6 +148,12 @@
     .publication-info h3 {
       color: #17324d;
       margin-top: 0;
+      font-size: 20px;
+      line-height: 1.4;
+    }
+
+    .publication-info p {
+      color: #555;
     }
 
     .publication-button {
@@ -122,14 +164,46 @@
       border-radius: 6px;
       text-decoration: none;
       margin-top: 10px;
+      font-weight: bold;
+      transition: background 0.2s ease;
     }
 
     .publication-button:hover,
     .publication-button:focus-visible {
       background: #285781;
+      color: white;
     }
 
-    /* IMMUNONCOMICS CONSULTING */
+    /* =========================
+       ACADEMIC PROFILES
+    ========================= */
+
+    .academic-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 15px;
+    }
+
+    .academic-links a {
+      display: inline-block;
+      background: #e8eef4;
+      color: #17324d;
+      padding: 9px 16px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .academic-links a:hover,
+    .academic-links a:focus-visible {
+      background: #d4e2ef;
+      text-decoration: underline;
+    }
+
+    /* =========================
+       IMMUNONCOMICS CONSULTING
+    ========================= */
 
     #ImmunOncOmics {
       background: white;
@@ -145,13 +219,17 @@
 
     #ImmunOncOmics ul {
       padding-left: 25px;
+      margin-top: 20px;
     }
 
     #ImmunOncOmics li {
       margin-bottom: 12px;
+      line-height: 1.6;
     }
 
-    /* SPOTIFY PLAYER */
+    /* =========================
+       SCIENCE POPULARIZATION
+    ========================= */
 
     .spotify-player {
       display: block;
@@ -159,18 +237,48 @@
       height: 232px;
       border: 0;
       border-radius: 12px;
+      margin-top: 20px;
     }
 
-    /* FOOTER */
+    .spotify-link {
+      display: inline-block;
+      background: #176b3a;
+      color: white;
+      padding: 10px 20px;
+      border-radius: 6px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .spotify-link:hover,
+    .spotify-link:focus-visible {
+      background: #12542e;
+      color: white;
+    }
+
+    /* =========================
+       CONTACT
+    ========================= */
+
+    .contact-links p {
+      margin-bottom: 15px;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
 
     footer {
       text-align: center;
       padding: 25px;
       background: #17324d;
       color: white;
+      margin-top: 50px;
     }
 
-    /* MOBILE RESPONSIVENESS */
+    /* =========================
+       MOBILE RESPONSIVENESS
+    ========================= */
 
     @media (max-width: 650px) {
 
@@ -178,9 +286,45 @@
         padding: 45px 15px;
       }
 
+      header h1 {
+        font-size: 30px;
+      }
+
+      header p {
+        font-size: 16px;
+      }
+
+      nav {
+        gap: 12px;
+        padding: 15px;
+      }
+
+      nav a {
+        font-size: 14px;
+      }
+
       section {
         margin: 20px auto;
         padding: 20px;
+      }
+
+      h2 {
+        font-size: 24px;
+      }
+
+      .publication-card {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      .publication-image {
+        width: 100%;
+      }
+
+      .publication-info h3 {
+        font-size: 18px;
       }
 
       #ImmunOncOmics {
@@ -188,15 +332,20 @@
         padding: 25px;
       }
 
-      .publication-card {
-        flex-direction: column;
-        align-items: stretch;
+      .academic-links {
+        gap: 10px;
       }
 
-      .publication-image {
-        width: 100%;
+      .spotify-player {
+        height: 232px;
       }
 
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
     }
 
   </style>
@@ -205,7 +354,9 @@
 
 <body>
 
-  <!-- HEADER -->
+  <!-- =========================
+       HEADER
+  ========================= -->
 
   <header>
 
@@ -216,7 +367,9 @@
   </header>
 
 
-  <!-- NAVIGATION -->
+  <!-- =========================
+       NAVIGATION
+  ========================= -->
 
   <nav aria-label="Main navigation">
 
@@ -235,7 +388,9 @@
 
   <main>
 
-    <!-- ABOUT -->
+    <!-- =========================
+         ABOUT
+    ========================= -->
 
     <section id="about">
 
@@ -250,7 +405,9 @@
     </section>
 
 
-    <!-- SCIENTIFIC PUBLICATIONS -->
+    <!-- =========================
+         SCIENTIFIC PUBLICATIONS
+    ========================= -->
 
     <section id="publications">
 
@@ -281,7 +438,9 @@
             target="_blank"
             rel="noopener noreferrer"
             class="publication-button">
+
             Read Publication
+
           </a>
 
         </div>
@@ -292,38 +451,47 @@
       <h3>All Publications</h3>
 
       <p>
+        Explore my complete list of scientific publications
+        and academic profiles:
+      </p>
+
+      <div class="academic-links">
 
         <a
           href="https://scholar.google.com/citations?user=hzRJUlYAAAAJ&amp;hl=fr&amp;oi=ao"
           target="_blank"
           rel="noopener noreferrer">
-          Google Scholar
-        </a>
 
-        |
+          Google Scholar
+
+        </a>
 
         <a
           href="https://orcid.org/0000-0002-9514-313X"
           target="_blank"
           rel="noopener noreferrer">
-          ORCID
-        </a>
 
-        |
+          ORCID
+
+        </a>
 
         <a
           href="https://www.researchgate.net/profile/Guillaume-Mestrallet"
           target="_blank"
           rel="noopener noreferrer">
+
           ResearchGate
+
         </a>
 
-      </p>
+      </div>
 
     </section>
 
 
-    <!-- IMMUNONCOMICS CONSULTING -->
+    <!-- =========================
+         IMMUNONCOMICS CONSULTING
+    ========================= -->
 
     <section id="ImmunOncOmics">
 
@@ -334,128 +502,29 @@
         immunology, immunogenomics, and precision oncology.
       </p>
 
+      <h3>Areas of Expertise</h3>
+
       <ul>
 
         <li>
-          Single-cell RNA sequencing (scRNA-seq)
+          <strong>Single-cell RNA sequencing (scRNA-seq)</strong>
         </li>
 
         <li>
-          Spatial transcriptomics
+          <strong>Spatial transcriptomics</strong>
         </li>
 
         <li>
-          Whole-exome sequencing (WES)
+          <strong>Whole-exome sequencing (WES)</strong>
         </li>
 
         <li>
-          Neoantigen identification and prioritization
+          <strong>Neoantigen identification and prioritization</strong>
         </li>
 
         <li>
-          Personalized mRNA vaccine design
+          <strong>Personalized mRNA vaccine design</strong>
         </li>
 
         <li>
-          HLA typing and immunogenomic analysis
-        </li>
-
-      </ul>
-
-    </section>
-
-
-    <!-- SCIENCE POPULARIZATION -->
-
-    <section id="popularization">
-
-      <h2>
-        Science Popularization / Vulgarisation Scientifique
-      </h2>
-
-      <p>
-        Beyond academic research, I am interested in making
-        science accessible to a broader audience through
-        science communication and outreach activities.
-      </p>
-
-      <p>
-        Listen to my science popularization podcast on Spotify
-        (English/Français):
-      </p>
-
-      <p>
-
-        <a
-          href="https://open.spotify.com/show/4gGV2WUTfLhsTa920xtIXP"
-          target="_blank"
-          rel="noopener noreferrer">
-
-          🎧 Listen on Spotify
-
-        </a>
-
-      </p>
-
-      <iframe
-        title="Science popularization podcast on Spotify"
-        class="spotify-player"
-        src="https://open.spotify.com/embed/show/4gGV2WUTfLhsTa920xtIXP"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-        loading="lazy">
-      </iframe>
-
-    </section>
-
-
-    <!-- CONTACT -->
-
-    <section id="contact">
-
-      <h2>Contact</h2>
-
-      <p>
-
-        <strong>LinkedIn:</strong>
-
-        <a
-          href="https://www.linkedin.com/in/gmestrallet/"
-          target="_blank"
-          rel="noopener noreferrer">
-
-          Guillaume Mestrallet
-
-        </a>
-
-      </p>
-
-      <p>
-
-        <strong>GitHub:</strong>
-
-        <a
-          href="https://github.com/gmestrallet"
-          target="_blank"
-          rel="noopener noreferrer">
-
-          gmestrallet
-
-        </a>
-
-      </p>
-
-    </section>
-
-  </main>
-
-
-  <!-- FOOTER -->
-
-  <footer>
-
-    © 2026 Guillaume Mestrallet
-
-  </footer>
-
-</body>
-</html>
+          <strong>HLA typing and immunogenomic analysis</strong
