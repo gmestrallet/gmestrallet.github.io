@@ -247,13 +247,34 @@
       color: white;
     }
 
-    /* =========================
-       CONTACT
-    ========================= */
+/* =========================
+   CONTACT
+========================= */
 
-    .contact-links p {
-      margin-bottom: 15px;
-    }
+.contact-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 15px;
+}
+
+.contact-links a {
+  display: inline-block;
+  background: #e8eef4;
+  color: #17324d;
+  padding: 9px 16px;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.contact-links a:hover,
+.contact-links a:focus-visible {
+  background: #d4e2ef;
+  text-decoration: underline;
+}
+
 
     /* =========================
        FOOTER
@@ -603,51 +624,33 @@
     </section>
 
 
-    <!-- =========================
-         CONTACT
-    ========================= -->
+<!-- =========================
+     CONTACT
+========================= -->
 
-    <section id="contact">
+<section id="contact">
 
-      <h2>Contact</h2>
+  <h2>Contact</h2>
 
-      <div class="contact-links">
+  <div class="contact-links">
 
-        <p>
+    <a
+      href="https://www.linkedin.com/in/gmestrallet/"
+      target="_blank"
+      rel="noopener noreferrer">
+      LinkedIn
+    </a>
 
-          <strong>LinkedIn:</strong>
+    <a
+      href="https://github.com/gmestrallet"
+      target="_blank"
+      rel="noopener noreferrer">
+      GitHub
+    </a>
 
-          <a
-            href="https://www.linkedin.com/in/gmestrallet/"
-            target="_blank"
-            rel="noopener noreferrer">
+  </div>
 
-            Guillaume Mestrallet
-
-          </a>
-
-        </p>
-
-        <p>
-
-          <strong>GitHub:</strong>
-
-          <a
-            href="https://github.com/gmestrallet"
-            target="_blank"
-            rel="noopener noreferrer">
-
-            gmestrallet
-
-          </a>
-
-        </p>
-
-      </div>
-
-    </section>
-
-  </main>
+</section>
 
 
   <!-- =========================
