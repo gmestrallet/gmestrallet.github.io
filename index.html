@@ -5,6 +5,56 @@
  <meta name="viewport" content="width=device-width, initial-scale=1.0">
  <title>Guillaume Mestrallet | Scientist</title>
  <style>
+ .publication-card {
+ display: flex;
+ align-items: center;
+ gap: 30px;
+ background: white;
+ padding: 25px;
+ margin: 25px 0;
+ border-radius: 12px;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.publication-image {
+ width: 40%;
+ height: auto;
+ border-radius: 8px;
+ object-fit: contain;
+}
+
+.publication-info {
+ flex: 1;
+}
+
+.publication-info h3 {
+ color: #17324d;
+ margin-top: 0;
+}
+
+.publication-button {
+ display: inline-block;
+ background: #17324d;
+ color: white;
+ padding: 10px 20px;
+ border-radius: 6px;
+ text-decoration: none;
+ margin-top: 10px;
+}
+
+.publication-button:hover {
+ background: #285781;
+}
+
+@media (max-width: 650px) {
+ .publication-card {
+  flex-direction: column;
+ }
+
+ .publication-image {
+  width: 100%;
+ }
+}
  body {
  font-family: Arial, sans-serif;
  margin: 0;
@@ -70,34 +120,53 @@
 
 <section id="publications">
  <h2>Scientific Publications</h2>
- <p>
- Explore my scientific publications and academic profile:
- </p>
+
+ <h3>Selected Publications</h3>
+
+ <div class="publication-card">
+
+  <img
+   src="cell-reports-medicine.png"
+   alt="Graphical abstract of Cell Reports Medicine publication"
+   class="publication-image">
+
+  <div class="publication-info">
+
+   <h3>Reprogramming T cell-myeloid crosstalk overcomes immune resistance in colorectal cancer</h3>
+
+   <p>
+    <em>Cell Reports Medicine, 2026</em>
+   </p>
+
+   <a href="https://doi.org/10.1016/j.xcrm.2026.102786"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="publication-button">
+      Read Publication
+   </a>
+
+  </div>
+
+ </div>
+
+ <h3>All Publications</h3>
 
  <p>
-  <strong>Google Scholar:</strong>
   <a href="https://scholar.google.com/citations?user=hzRJUlYAAAAJ&hl=fr&oi=ao"
      target="_blank" rel="noopener noreferrer">
-   Guillaume Mestrallet
+   Google Scholar
   </a>
- </p>
-
- <p>
-  <strong>ORCID:</strong>
+  |
   <a href="https://orcid.org/0000-0002-9514-313X"
      target="_blank" rel="noopener noreferrer">
-   0000-0002-9514-313X
+   ORCID
   </a>
- </p>
-
- <p>
-  <strong>ResearchGate:</strong>
+  |
   <a href="https://www.researchgate.net/profile/Guillaume-Mestrallet"
      target="_blank" rel="noopener noreferrer">
-   Guillaume Mestrallet
+   ResearchGate
   </a>
  </p>
-</section>
 
 <section id="ImmunOncOmics">
  <h2>ImmunOncOmics | Bioinformatics Consulting</h2>
